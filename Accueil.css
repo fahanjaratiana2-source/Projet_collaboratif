@@ -1,0 +1,182 @@
+:root {
+  --fond: #f5f4f1;
+  --bleu: #354a6e;
+  --titre: #2f3949;
+  --texte: #16181d;
+  --gris: #7d7f83;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background: var(--fond);
+  color: var(--texte);
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+}
+
+.container {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+header {
+  padding-top: 27px;
+}
+
+.menu {
+  display: flex;
+  justify-content: flex-end;
+  gap: 2px;
+  margin-right: -14px;
+}
+
+.menu a {
+  height: 40px;
+  padding: 0 14px;
+  border-radius: 20px;
+  font-size: 17.7px;
+  line-height: 40px;
+  color: var(--gris);
+  white-space: nowrap;
+}
+
+.menu a:hover {
+  color: var(--bleu);
+}
+
+.menu a.actif {
+  background: var(--bleu);
+  color: #fff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.18);
+}
+
+.hero {
+  padding-top: 113px;
+}
+
+.hero h1 {
+  font-size: 57.7px;
+  font-weight: 700;
+  line-height: 70px;
+  color: var(--titre);
+}
+
+.hero p {
+  max-width: 410px;
+  margin-top: 9px;
+  font-size: 20.6px;
+  line-height: 28.5px;
+}
+
+.bouton {
+  display: inline-block;
+  width: 147px;
+  height: 47px;
+  margin-top: 20px;
+  border-radius: 8px;
+  background: var(--bleu);
+  color: #fff;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 47px;
+  text-align: center;
+}
+
+.bouton:hover {
+  background: #2a3b59;
+}
+
+.cartes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-top: 73px;
+  padding-bottom: 40px;
+}
+
+.carte {
+  min-height: 220px;
+  padding: 29px 26px 29px 30px;
+  background: #fff;
+  border: 1px solid #dedee0;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.icone {
+  display: grid;
+  place-items: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 6px;
+}
+
+.icone svg {
+  width: 30px;
+  height: 30px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.verte {
+  background: #def7e5;
+  color: #5caf75;
+}
+
+.bleue {
+  background: #ddecfd;
+  color: #4a93df;
+}
+
+.carte h2 {
+  margin-top: 17px;
+  font-size: 22.8px;
+  line-height: 30px;
+  color: #08090b;
+}
+
+.carte p {
+  margin-top: 9px;
+  font-size: 17.7px;
+  line-height: 27px;
+}
+
+@media (max-width: 700px) {
+  .menu {
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-right: 0;
+  }
+
+  .menu a {
+    font-size: 14px;
+    padding: 0 10px;
+  }
+
+  .hero {
+    padding-top: 56px;
+  }
+
+  .hero h1 {
+    font-size: 40px;
+    line-height: 48px;
+  }
+
+  .cartes {
+    grid-template-columns: 1fr;
+    margin-top: 48px;
+  }
+}
